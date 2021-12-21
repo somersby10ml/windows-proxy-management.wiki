@@ -1,3 +1,6 @@
 Welcome to the windows-proxy-management wiki!
 
-- [Install](./install)
+- [Install](./Install)
+- [Unistall](./Uninstall)
+- [Using](./Using)
+
