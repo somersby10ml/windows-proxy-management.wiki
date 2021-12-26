@@ -1,4 +1,2 @@
-Remove `%appdata%\Proxy Management` and windows-proxy-management directory
-```cmd
-rm -rf "%appdata%\Proxy Management" /y
-```
+After unchecking all 'autoplay' in options  
+Please remove the folder.  
