@@ -1,2 +1,2 @@
-After unchecking all 'autoplay' in options  
+After unchecking all `autorun` in options  
 Please remove the folder.  
